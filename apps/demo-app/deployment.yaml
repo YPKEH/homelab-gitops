@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:alpine
+          image: ghcr.io/ypkeh/demo-app:92885d1cbaf8adc4ce0f9859163ad8cf4d9d77dd
           ports:
             - containerPort: 80
