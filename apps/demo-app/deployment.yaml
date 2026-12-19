@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/ypkeh/demo-app:92885d1cbaf8adc4ce0f9859163ad8cf4d9d77dd
+          image: ghcr.io/ypkeh/demo-app:3b6105aa57c7b90674834d4920c98ba0855cabf4
           ports:
             - containerPort: 80
